@@ -1,16 +1,16 @@
 class Fluxcore < Formula
   desc "C++ compiler and simulator for FPGA hardware"
   homepage "https://github.com/dnd-labs-co/flux-releases"
-  version "0.1.0"
+  version "0.2.0"
 
   on_arm do
-    url "https://github.com/dnd-labs-co/flux-releases/releases/download/v0.1.0/flux-0.1.0-macos-arm64.tar.gz"
-    sha256 "014e3555b090effa6e24d1ffe35409284de9c4c3353d94ce1da45a311a7f024b"
+    url "https://github.com/dnd-labs-co/flux-releases/releases/download/v0.2.0/flux-0.2.0-macos-arm64.tar.gz"
+    sha256 "4f72330111a3adf83a1eb9cdca086f9af42f1464548465f178f9654a95314e73"
   end
 
   on_intel do
-    url "https://github.com/dnd-labs-co/flux-releases/releases/download/v0.1.0/flux-0.1.0-macos-x86_64.tar.gz"
-    sha256 "6ac4f8b19db64adfbe5fbc694a4951a258232d35ba13728fa5ac821d97f73b16"
+    url "https://github.com/dnd-labs-co/flux-releases/releases/download/v0.2.0/flux-0.2.0-macos-x86_64.tar.gz"
+    sha256 "4c52df84393059a28b5fb3c3519c00a294b2b72682f2cc6ce96078d7134d0531"
   end
 
   depends_on macos: :sequoia
